@@ -1,0 +1,5 @@
+name=input()
+days=float(input())
+print(type(days ))
+parse_day=round( days/7)
+print(f' Hi {name} you have {parse_day} weeks left')
