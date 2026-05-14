@@ -27,7 +27,7 @@ class UserRequest(BaseModel):
     email: str = Field(min_length=3, max_length=100)
     first_name: str = Field(min_length=3, max_length=100)
     last_name: str = Field(min_length=3, max_length=100)
-    password: str = Field(min_length=3, max_length=100)
+    password: str = Field(min_length=3, max_length=50)
     role: str = Field(min_length=3, max_length=100)
     phone_number: str = Field(min_length=6, max_length=20)
     
